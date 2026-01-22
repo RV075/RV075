@@ -12,7 +12,7 @@ De meerderheid van deze repositories en projecten zijn in het Nederlands.
 * Huiswerk
 * Persoonlijke experimenten
   
-📈 Het doel van de inhoud is om te leren.
+📈 Het hoofddoel van deze inhoud is om te leren.
 
 ---
 
@@ -26,7 +26,7 @@ The majority of these repositories and projects are in Dutch.
 * Homework 
 * Personal experiments
 
-📈 The goal of the content is to learn.
+📈 The main goal of this content is to learn.
 
 ---
 
