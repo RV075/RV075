@@ -3,30 +3,30 @@
 ---
 
 # **Nederlands (Dutch)**
-Deze repositories worden gebruikt voor **projecten van lessen en persoonlijke projecten**.
+📂 Deze repositories worden gebruikt voor **projecten van lessen en persoonlijke projecten**.
+De meerderheid van deze repositories en projecten zijn in het Nederlands.
 ### Wat deze repositories bevatten:
 * Projecten
 * Opdrachten
 * Huiswerk
 * Persoonlijke experimenten
   
-Het doel van de inhoud is om te leren.
+📈 Het doel van de inhoud is om te leren.
 
 ---
 
 # **English (Engels)**
-These repositories are used for **projects of lessons and personal projects**.
+📂 These repositories are used for **projects of lessons and personal projects**.
+The majority of these repositories and projects are in Dutch.
 ### What these repositories include:
 * Projects
 * Assignments
 * Homework 
 * Personal experiments
 
-The goal of the content is to learn.
+📈 The goal of the content is to learn.
 
 ---
-
-<!-- emojis toevoegen
 
 <!--
 **RV075/RV075** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
