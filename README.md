@@ -1,4 +1,32 @@
-## Hi there 👋
+<img width="1032" height="356" alt="image" alt="Schermafbeelding 2025-11-13 110621" src="https://github.com/user-attachments/assets/ca59888f-2979-457b-bffe-9a16f7d9b7f7" />
+
+---
+
+# **Nederlands (Dutch)**
+Deze repositories worden gebruikt voor **projecten van lessen en persoonlijke projecten**.
+### Wat deze repositories bevatten:
+* Projecten
+* Opdrachten
+* Huiswerk
+* Persoonlijke experimenten
+  
+Het doel van de inhoud is om te leren.
+
+---
+
+# **English (Engels)**
+These repositories are used for **projects of lessons and personal projects**.
+### What these repositories include:
+* Projects
+* Assignments
+* Homework 
+* Personal experiments
+
+The goal of the content is to learn.
+
+---
+
+<!-- emojis toevoegen
 
 <!--
 **RV075/RV075** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
