@@ -4,6 +4,7 @@
 
 # **Nederlands (Dutch)**
 📂 Deze repositories worden gebruikt voor **projecten van lessen en persoonlijke projecten**.
+
 De meerderheid van deze repositories en projecten zijn in het Nederlands.
 ### Wat deze repositories bevatten:
 * Projecten
@@ -17,6 +18,7 @@ De meerderheid van deze repositories en projecten zijn in het Nederlands.
 
 # **English (Engels)**
 📂 These repositories are used for **projects of lessons and personal projects**.
+
 The majority of these repositories and projects are in Dutch.
 ### What these repositories include:
 * Projects
