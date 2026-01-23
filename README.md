@@ -1,6 +1,7 @@
 <img width="1032" height="356" alt="image" alt="Schermafbeelding 2025-11-13 110621" src="https://github.com/user-attachments/assets/ca59888f-2979-457b-bffe-9a16f7d9b7f7" />
 
 ---
+---
 
 # **Nederlands (Dutch)**
 📂 Deze repositories worden gebruikt voor **projecten van lessen en persoonlijke projecten**.
@@ -27,6 +28,7 @@ _Aan het leren:_
 * 🖥️ _C#_
 
 ---
+---
 
 # **English (Engels)**
 📂 These repositories are used for **projects of lessons and personal projects**.
@@ -52,6 +54,7 @@ _Learning:_
 * 🖌️ _HTML/CSS_
 * 🖥️ _C#_
 
+---
 ---
 
 <!--
