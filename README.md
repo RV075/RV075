@@ -18,14 +18,16 @@ De meerderheid van deze repositories en projecten zijn in het Nederlands.
 ---
 
 _Huidige projecten:_
-* 🏫 _Versiebeheer-eigen-repository (Eigen repository voor versiebeheer)_
-* 🏫 _groep (Groepsrepository voor versiebeheer)_
-* 📜 _vntest (Persoonlijk project, WIP)_
+* 🏫 _SharpPhone (C# applicatie)_
+* 🏫 _JavaScript-opdrachten_
+* 🏫 _PHP-opdrachten_
+* 🏫 _Basis C#_ 📜
 
 _Aan het leren:_
 * 🐍 _Python_
-* 🖌️ _HTML/CSS_
+* 🖌️ _HTML, CSS & JavaScript_
 * 🖥️ _C#_
+* 🗃️ _PHP_
 
 ---
 ---
@@ -45,14 +47,16 @@ The majority of these repositories and projects are in Dutch.
 ---
 
 _Current projects:_
-* 🏫 _Versiebeheer-eigen-repository (Own repository for version control)_
-* 🏫 _groep (Group repository for version control)_
-* 📜 _vntest (Personal project, WIP)_
+* 🏫 _SharpPhone (C# application)_
+* 🏫 _JavaScript-opdrachten (assignments)_
+* 🏫 _PHP-opdrachten (assignments)_
+* 🏫 _Basic C#_ 📜
 
 _Learning:_
 * 🐍 _Python_
-* 🖌️ _HTML/CSS_
+* 🖌️ _HTML, CSS & JavaScript_
 * 🖥️ _C#_
+* 🗃️ _PHP_
 
 ---
 ---
