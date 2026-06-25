@@ -20,7 +20,7 @@ De meerderheid van deze repositories en projecten zijn in het Nederlands.
 _Huidige projecten:_
 * 🏫 _Meester-Project_
 * 🏫 _JavaScript-opdrachten_
-* 🏫 _PHP-opdrachten_
+* 🏫 _(Python Gevorderd)_
 
 _Aan het leren:_
 * 🐍 _Python_
@@ -48,7 +48,7 @@ The majority of these repositories and projects are in Dutch.
 _Current projects:_
 * 🏫 _Meester-Project (final project)_
 * 🏫 _JavaScript-opdrachten (assignments)_
-* 🏫 _PHP-opdrachten (assignments)_
+* 🏫 _(Python Advanced)_
 
 _Learning:_
 * 🐍 _Python_
